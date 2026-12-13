@@ -16,7 +16,7 @@
 - [x] UI rendered on DSH 0.3.0-rc.1 + React 19 (Resources tab, no console errors)
 - [x] GitHub repository created and pushed: https://github.com/Lyrrrecoral/dsh-resource-platform
 - [ ] `dsh-plugin` topic added (manual; GITHUB_TOKEN cannot set repository topics)
-- [ ] GitHub Release v1.1.0 with tarballs created
+- [x] GitHub Release v1.1.0 with tarballs created: https://github.com/Lyrrrecoral/dsh-resource-platform/releases/tag/v1.1.0
 - [x] Repository URL added to package metadata
 
 The last four items require GitHub credentials/repository ownership.
