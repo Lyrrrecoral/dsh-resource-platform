@@ -12,7 +12,7 @@ for (const name of packages) {
   need(pkg.name === name, `package name is ${pkg.name}`);
   need(typeof pkg.version === "string" && /^\d+\.\d+\.\d+$/.test(pkg.version), "version is not stable semver");
   need(pkg.license === "MIT", "license must be MIT");
-  need(pkg.engines?.dsh === ">=0.2.0-rc.2 <0.3.0", "engines.dsh missing/incorrect");
+  need(pkg.engines?.dsh === ">=0.2.0-rc.2 <0.4.0", "engines.dsh missing/incorrect");
   need(pkg.dsh?.bundle?.patch === "./cordis.patch.yml", "dsh.bundle.patch missing");
   need(existsSync(join(dir, "cordis.patch.yml")), "cordis.patch.yml missing");
   need(existsSync(join(dir, "LICENSE")), "LICENSE missing");

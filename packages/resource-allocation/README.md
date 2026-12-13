@@ -23,12 +23,13 @@ present.
 ## Install
 
 ```sh
-dsh plugin --profile web add /absolute/path/resource-allocation-1.0.4.tgz
+dsh plugin --profile web add /absolute/path/resource-allocation-1.0.5.tgz
 dsh plugin --profile web add ./packages/resource-allocation
 ```
 
 Requires Linux with systemd for managed transient units. Other platforms can
-still use the observation and queue tools.
+still use the observation and queue tools. Tested with DSH 0.2.1-rc.5 and
+0.3.0-rc.1; the `engines.dsh` range is `>=0.2.0-rc.2 <0.4.0`.
 
 ## Storage
 

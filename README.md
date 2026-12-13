@@ -7,9 +7,9 @@ This repository contains three installable DSH bundles:
 
 | Package | Version | Role |
 |---|---|---|
-| [`hardware-guard`](packages/hardware-guard/) | 1.0.1 | Host hardware profile, pressure guard, watchdog, sandbox wrapping, disk cleanup |
-| [`resource-allocation`](packages/resource-allocation/) | 1.0.4 | Session-owned long-task runs, optional labels, orphan observation, read-only queue/policy |
-| [`resource-allocation-ui`](packages/resource-allocation-ui/) | 1.0.5 | Resources tab: current/other session ledger, process lookup and disk cleanup |
+| [`hardware-guard`](packages/hardware-guard/) | 1.0.2 | Host hardware profile, pressure guard, watchdog, sandbox wrapping, disk cleanup |
+| [`resource-allocation`](packages/resource-allocation/) | 1.0.5 | Session-owned long-task runs, optional labels, orphan observation, read-only queue/policy |
+| [`resource-allocation-ui`](packages/resource-allocation-ui/) | 1.0.6 | Resources tab: current/other session ledger, process lookup and disk cleanup |
 
 **中文简介：** 这是一个 DSH 资源平台组合：硬件守卫负责保护宿主机；资源分配负责任务运行、归属和队列；资源监控 UI 把本会话与其他会话的占位/等待/孤儿进程放在一个页面里，并提供按需进程查询与磁盘清理。
 
@@ -48,8 +48,9 @@ labels, not a registration prerequisite.
 
 ## Requirements
 
-- Node.js 20 or newer.
-- DeepSeek Harness 0.2.x (`engines.dsh: >=0.2.0-rc.2 <0.3.0`).
+- Node.js 20 or newer; DSH 0.3.0-rc.1 itself requires Node 24.22.3 or newer.
+- DeepSeek Harness `>=0.2.0-rc.2 <0.4.0` (tested on 0.2.1-rc.5 and 0.3.0-rc.1).
+- React 18 or 19; DSH 0.3.0-rc.1 uses React 19.
 - Linux with systemd for `resource_run` managed units.
 - A DSH web profile for the Resources UI.
 
@@ -58,9 +59,9 @@ labels, not a registration prerequisite.
 ### Option A: release tarballs
 
 ```sh
-dsh plugin --profile web add /absolute/path/hardware-guard-1.0.1.tgz
-dsh plugin --profile web add /absolute/path/resource-allocation-1.0.4.tgz
-dsh plugin --profile web add /absolute/path/resource-allocation-ui-1.0.5.tgz
+dsh plugin --profile web add /absolute/path/hardware-guard-1.0.2.tgz
+dsh plugin --profile web add /absolute/path/resource-allocation-1.0.5.tgz
+dsh plugin --profile web add /absolute/path/resource-allocation-ui-1.0.6.tgz
 ```
 
 Restart DSH after installing the three bundles. Replacing a bundle also
@@ -131,5 +132,5 @@ MIT. See [LICENSE](LICENSE).
 
 ## GitHub discovery
 
-The public repository is https://github.com/Lyrrrecoral/dsh-resource-platform and the first release is https://github.com/Lyrrrecoral/dsh-resource-platform/releases/tag/v1.0.0. Add the `dsh-plugin` topic on the repository About panel for discoverability. See the official
+The public repository is https://github.com/Lyrrrecoral/dsh-resource-platform and the first release is https://github.com/Lyrrrecoral/dsh-resource-platform/releases/tag/v1.1.0. Add the `dsh-plugin` topic on the repository About panel for discoverability. See the official
 [packaging and install guide](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.md).

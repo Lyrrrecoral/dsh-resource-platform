@@ -20,7 +20,7 @@
 ## 安装
 
 ```sh
-dsh plugin --profile web add /absolute/path/hardware-guard-1.0.1.tgz
+dsh plugin --profile web add /absolute/path/hardware-guard-1.0.2.tgz
 ```
 
 或从目录安装：

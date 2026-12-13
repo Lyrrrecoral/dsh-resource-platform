@@ -19,7 +19,7 @@
 ## 安装
 
 ```sh
-dsh plugin --profile web add /absolute/path/resource-allocation-1.0.4.tgz
+dsh plugin --profile web add /absolute/path/resource-allocation-1.0.5.tgz
 ```
 
 托管 run 需要 Linux + systemd；其他平台仍可使用观察和队列工具。

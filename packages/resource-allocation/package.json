@@ -1,13 +1,13 @@
 {
   "name": "resource-allocation",
   "description": "Resource allocation for DeepSeek Harness: session-owned long-task runs, optional labels, orphan observation and a read-only scheduler queue.",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "license": "MIT",
   "type": "module",
   "packageManager": "pnpm@11.7.0",
   "engines": {
     "node": ">=20.0.0",
-    "dsh": ">=0.2.0-rc.2 <0.3.0"
+    "dsh": ">=0.2.0-rc.2 <0.4.0"
   },
   "main": "lib/index.js",
   "exports": {
@@ -74,9 +74,9 @@
   },
   "dependencies": {},
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.0.4",
-    "@deepseek-ai/dsh-home-paths": "^0.2.0-rc.2",
-    "@deepseek-ai/dsh-tools": "^0.2.0-rc.2",
+    "@deepseek-ai/cordis": ">=4.0.4 <5.0.0",
+    "@deepseek-ai/dsh-home-paths": ">=0.2.0-rc.2 <0.4.0",
+    "@deepseek-ai/dsh-tools": ">=0.2.0-rc.2 <0.4.0",
     "@deepseek-ai/schemastery": "^3.18.4"
   },
   "keywords": [

@@ -24,12 +24,13 @@ Project/task IDs are optional labels on runs.
 ## Install
 
 ```sh
-dsh plugin --profile web add /absolute/path/resource-allocation-ui-1.0.5.tgz
+dsh plugin --profile web add /absolute/path/resource-allocation-ui-1.0.6.tgz
 dsh plugin --profile web add ./packages/resource-allocation-ui
 ```
 
-The package declares both `dsh.bundle` and `dsh.client`; no manual row insert is
-required.
+The package declares both `dsh.bundle` and `dsh.client`; no manual row insert
+is required. Tested on DSH 0.3.0-rc.1 with React 19, and on DSH 0.2.x with
+React 18; the peer range accepts both React 18 and 19.
 
 ## Tests
 

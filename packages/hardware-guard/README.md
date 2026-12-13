@@ -23,7 +23,7 @@ kills remain off until the operator confirms the profile with the
 ## Install
 
 ```sh
-dsh plugin --profile web add /absolute/path/hardware-guard-1.0.1.tgz
+dsh plugin --profile web add /absolute/path/hardware-guard-1.0.2.tgz
 dsh plugin --profile web add ./packages/hardware-guard
 ```
 
@@ -32,8 +32,8 @@ Restart DSH after installing or replacing a bundle.
 ## Requirements
 
 - Node.js >= 20
-- DeepSeek Harness `>=0.2.0-rc.2 <0.3.0`
-- Linux for `prlimit`/proc/sandbox features; other platforms degrade safely
+- DeepSeek Harness `>=0.2.0-rc.2 <0.4.0` (tested on 0.2.1-rc.5 and 0.3.0-rc.1)
+- DSH 0.3.0-rc.1 itself requires Node 24.22.3+; Linux is required for `prlimit`/proc/sandbox features
 
 ## Configuration
 

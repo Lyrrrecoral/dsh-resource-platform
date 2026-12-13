@@ -35,12 +35,12 @@ gh repo edit Lyrrrecoral/dsh-resource-platform \
 ## 3. Release assets
 
 ```sh
-gh release create v1.0.0 \
-  dist/hardware-guard-1.0.1.tgz \
-  dist/resource-allocation-1.0.4.tgz \
-  dist/resource-allocation-ui-1.0.5.tgz \
+gh release create v1.1.0 \
+  dist/hardware-guard-1.0.2.tgz \
+  dist/resource-allocation-1.0.5.tgz \
+  dist/resource-allocation-ui-1.0.6.tgz \
   dist/SHA256SUMS \
-  --title "DSH Resource Platform v1.0.0" \
+  --title "DSH Resource Platform v1.1.0" \
   --notes-file RELEASE-NOTES.md
 ```
 

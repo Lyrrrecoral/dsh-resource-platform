@@ -23,7 +23,7 @@
 ## 安装
 
 ```sh
-dsh plugin --profile web add /absolute/path/resource-allocation-ui-1.0.5.tgz
+dsh plugin --profile web add /absolute/path/resource-allocation-ui-1.0.6.tgz
 dsh plugin --profile web add ./packages/resource-allocation-ui
 ```
 

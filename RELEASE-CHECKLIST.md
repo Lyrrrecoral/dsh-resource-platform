@@ -12,10 +12,11 @@
 - [x] Tarballs installed into a clean profile; one UI row and all three canonical routes verified
 - [x] Session-only queue enqueue verified from installed tarball
 - [x] Privacy audit of tracked files and tarballs: PASS
-- [x] Host tests run in the private development checkout (223 hardware / 236 resource)
+- [x] Host tests pass with DSH 0.3.0-rc.1 packages (223 hardware / 236 resource)
+- [x] UI rendered on DSH 0.3.0-rc.1 + React 19 (Resources tab, no console errors)
 - [x] GitHub repository created and pushed: https://github.com/Lyrrrecoral/dsh-resource-platform
 - [ ] `dsh-plugin` topic added (manual; GITHUB_TOKEN cannot set repository topics)
-- [x] GitHub Release with tarballs created: https://github.com/Lyrrrecoral/dsh-resource-platform/releases/tag/v1.0.0
+- [ ] GitHub Release v1.1.0 with tarballs created
 - [x] Repository URL added to package metadata
 
 The last four items require GitHub credentials/repository ownership.

@@ -6,9 +6,9 @@
 
 | 包 | 版本 | 作用 |
 |---|---|---|
-| `hardware-guard` | 1.0.1 | 主机硬件探测、压力守卫、watchdog、沙箱包装、磁盘清理 |
-| `resource-allocation` | 1.0.4 | 会话归属的受管长任务、可选标签、孤儿进程观察、只读队列/策略 |
-| `resource-allocation-ui` | 1.0.5 | 资源页：本会话/其他会话台账、进程查询、磁盘清理 |
+| `hardware-guard` | 1.0.2 | 主机硬件探测、压力守卫、watchdog、沙箱包装、磁盘清理 |
+| `resource-allocation` | 1.0.5 | 会话归属的受管长任务、可选标签、孤儿进程观察、只读队列/策略 |
+| `resource-allocation-ui` | 1.0.6 | 资源页：本会话/其他会话台账、进程查询、磁盘清理 |
 
 ## 独特性
 
@@ -19,9 +19,9 @@ GitHub 上没有发现完全相同的插件。现有 `dsh-monitor-pro`、`dsh-re
 ## 安装
 
 ```sh
-dsh plugin --profile web add /absolute/path/hardware-guard-1.0.1.tgz
-dsh plugin --profile web add /absolute/path/resource-allocation-1.0.4.tgz
-dsh plugin --profile web add /absolute/path/resource-allocation-ui-1.0.5.tgz
+dsh plugin --profile web add /absolute/path/hardware-guard-1.0.2.tgz
+dsh plugin --profile web add /absolute/path/resource-allocation-1.0.5.tgz
+dsh plugin --profile web add /absolute/path/resource-allocation-ui-1.0.6.tgz
 ```
 
 安装后重启 DSH。
@@ -48,7 +48,8 @@ UI 包已自带 `dsh.bundle` patch，不需要再手动插入资源页 row。
 ## 兼容与测试
 
 - Node.js 20+；
-- DSH `>=0.2.0-rc.2 <0.3.0`（开发验证于 0.2.1-rc.1）；
+- DSH `>=0.2.0-rc.2 <0.4.0`（已验证 0.2.1-rc.5 与 0.3.0-rc.1）；
+- DSH 0.3.0-rc.1 自身要求 Node 24.22.3+；React 18/19 均兼容。
 - 托管 run 需要 Linux + systemd。
 
 ```sh
