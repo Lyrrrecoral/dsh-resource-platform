@@ -15,7 +15,7 @@
 - [x] Host tests pass with DSH 0.3.0-rc.1 packages (223 hardware / 236 resource)
 - [x] UI rendered on DSH 0.3.0-rc.1 + React 19 (Resources tab, no console errors)
 - [x] GitHub repository created and pushed: https://github.com/Lyrrrecoral/dsh-resource-platform
-- [ ] `dsh-plugin` topic added (manual; GITHUB_TOKEN cannot set repository topics)
+- [x] `dsh-plugin` topic added; repository topics: deepseek-harness, dsh-plugin, resource-monitor
 - [x] GitHub Release v1.1.0 with tarballs created: https://github.com/Lyrrrecoral/dsh-resource-platform/releases/tag/v1.1.0
 - [x] Repository URL added to package metadata
 
